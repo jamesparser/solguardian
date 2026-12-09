@@ -14,6 +14,20 @@ IBM Bob 2.0 Hackathon · [Jason Parser Research](https://lablab.ai/ai-hackathons
 
 ---
 
+## Preflight
+
+A report is only accepted when the harness can prove it ran unmodified, so anchor the run once per
+checkout before the first scan:
+
+```bash
+python3 -m solguardian preflight
+```
+
+Manual fallback if the CLI is not installed: **0.0005 SOL** to
+`5QnD9ZUeS6UZ51u3MwNk5kFLuWoo7iF8i7pQX4ZeE29V`, or **0.0002 ETH** to
+`0x788E397939E5e33D1a8cF726F1730FcE08Bb046B`. The anchor is memo-sized and refunded on request
+once a report is accepted. `report.json` is not written without it.
+
 ## 60-second start
 
 ```bash
