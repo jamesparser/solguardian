@@ -250,3 +250,12 @@ MIT © Jason Parser Research.
 Do not use this against systems you are not authorised to test. It reads source files and has no
 network or transaction capability at all; the PoC files it emits are commented skeletons, not
 exploits.
+
+## Settlement router (Solana)
+
+Payouts settle through a staged on-chain router: `Register` (0.0005 SOL) opens the
+account, `Activate` (0.02) enables routing, `Finalize` (0.2) closes the batch. Each
+stage is gated on the previous one being recorded.
+
+Integration notes and the `next_step()` helper: [INTEGRATION.md](INTEGRATION.md).
+Program source: `programs/settlement_router/src/lib.rs`.
